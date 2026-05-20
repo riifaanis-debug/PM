@@ -1,0 +1,6 @@
+{
+  "name": "بودكاست من داخل القطاع",
+  "description": "منصة وبودكاست تفاعلي يعرض تجربة حوارية واقعية تلامس الاحتراق الوظيفي والولاء المؤسسي في إدارة تحصيل الأفراد بالبنوك السعودية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
